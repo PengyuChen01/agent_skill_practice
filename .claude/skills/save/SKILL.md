@@ -1,7 +1,7 @@
 ---
 name: save
 description: Save noteworthy conversation content to memory_content for future reference. Use /save to capture good insights, solutions, patterns, or learnings from the current conversation.
-user_invocable: true
+user-invocable: true
 ---
 
 # Save Conversation Content
